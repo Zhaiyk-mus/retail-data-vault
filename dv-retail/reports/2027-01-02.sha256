@@ -1,0 +1,6 @@
+85f928affcb73ef03d5df56441aee6409cf5497eb9c6fe74310db8c18a128168  landing/2027-01-02/src_cards/data.parquet
+103df916729905a644da40a30f0411048fbb57f66242bfe387189d40d633b82e  landing/2027-01-02/src_clients/data.parquet
+c8bf210e05f12686a77d3a2bcdde40588e19aee171cf39b07740f06191e34009  landing/2027-01-02/src_products/data.parquet
+d56f44550947f565a7155827082930736d471e332e31031c645b29d46229c59b  landing/2027-01-02/src_receipt_lines/data.parquet
+0b50f9ff6e5be38401f5d0796f5b7a6dd34aba068c6e517ec6719dd14ca72a2c  landing/2027-01-02/src_receipts/data.parquet
+9ecd5315516695aedd85eb6a99d6e991c698c0633bfd3b87bf2d6b0a19745dc2  landing/2027-01-02/src_stores/data.parquet

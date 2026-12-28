@@ -1,0 +1,11 @@
+name: dv_retail
+version: '1.0.0'
+config-version: 2
+profile: dv_retail
+model-paths: [models]
+models:
+  dv_retail:
+    +file_format: iceberg
+    +materialized: table
+    vault:
+      +materialized: vault_append
