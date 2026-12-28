@@ -1,5 +1,0 @@
-pyspark==3.5.3
-dbt-core==1.11.17
-dbt-spark[session]==1.11.1
-pyarrow==17.0.0
-numpy==1.26.4

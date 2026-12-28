@@ -1,8 +1,0 @@
-version: 2
-models:
-  - name: bridge_receipt_client
-    description: Владелец карты на дату продажи и способ определения клиента. Одна строка на шапку чека.
-    data_tests:
-      - valid_key:
-          arguments:
-            columns: [receipt_hk]
